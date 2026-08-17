@@ -3,43 +3,42 @@
 <title>PXEngine — Demo review</title>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#15161A;--ink2:#4C4F57;--ink3:#83878F;--line:#E1E2E6;--line2:#EFF0F2;
---bg:#FCFCFD;--card:#FFFFFF;--gold:#8A6D1F;--goldbg:#FBF6E8;--goldline:#E3D5AB;--mark:#FCC311}
+:root{--ink:#15161A;--ink2:#494C54;--ink3:#7C808A;--line:#DCDDE1;--line2:#EDEEF1;--bg:#FCFCFD;--soft:#F8F8FA;--gold:#8A6D1F;--goldbg:#FBF6E8;--goldline:#E5D8B0;--mark:#FCC311;--card:#FFFFFF}
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{height:100%}
 body{background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif;
 font-size:17px;line-height:1.5;-webkit-font-smoothing:antialiased;
 display:flex;flex-direction:column;min-height:100%}
-.wrap{width:100%;max-width:1500px;margin:0 auto;padding:18px 34px 0;flex:1;
+.wrap{width:100%;max-width:1500px;margin:0 auto;padding:14px 34px 0;flex:1;
 display:flex;flex-direction:column}
 /* header */
-header{padding-bottom:14px;border-bottom:2px solid var(--ink)}
+header{padding-bottom:12px;border-bottom:2px solid var(--ink)}
 .logo{height:23px;width:auto;display:block;margin-bottom:9px}
 h1{font-size:29px;font-weight:600;letter-spacing:-.022em;line-height:1.08}
 .sub{font-size:15.5px;color:var(--ink2);margin-top:5px}
 /* beats */
-.beats{flex:1;display:flex;flex-direction:column;gap:8px;padding:15px 0 16px}
+.beats{flex:1;display:flex;flex-direction:column;gap:6px;padding:12px 0 12px}
 .beat{display:grid;grid-template-columns:46px 1fr auto;gap:0 26px;align-items:center;
 background:var(--card);border:1px solid var(--line);border-radius:12px;
-padding:11px 22px;cursor:pointer;transition:border-color .12s,background .12s}
+padding:8px 22px;cursor:pointer;transition:border-color .12s,background .12s}
 .beat:hover{border-color:var(--ink3)}
 .beat.on{border-color:var(--gold);background:var(--goldbg);box-shadow:inset 4px 0 0 var(--gold)}
 .n{display:flex;align-items:center;gap:11px}
-.n i{font-style:normal;width:34px;height:34px;border-radius:50%;background:var(--line2);
-color:var(--ink2);font-size:16px;font-weight:700;display:flex;align-items:center;
+.n i{font-style:normal;width:30px;height:30px;border-radius:50%;background:var(--line2);
+color:var(--ink2);font-size:15px;font-weight:700;display:flex;align-items:center;
 justify-content:center;flex:none}
 .beat.on .n i{background:var(--ink);color:#fff}
-.bt{font-size:21px;font-weight:600;letter-spacing:-.015em}
-.bs{font-size:15px;color:var(--ink2);margin-top:2px}
+.bt{font-size:19.5px;font-weight:600;letter-spacing:-.015em}
+.bs{font-size:14.5px;color:var(--ink2);margin-top:1px}
 .acts{display:flex;gap:9px;flex:none}
 a.btn{display:inline-flex;align-items:center;gap:8px;font-size:15px;font-weight:600;
 text-decoration:none;color:var(--ink);background:#fff;border:1.5px solid var(--ink);
-border-radius:100px;padding:8px 18px;white-space:nowrap}
+border-radius:100px;padding:7px 17px;white-space:nowrap}
 a.btn:hover{background:var(--ink);color:#fff}
 a.btn.alt{border-color:var(--line);color:var(--ink2);font-weight:500}
 a.btn.alt:hover{background:var(--line2);color:var(--ink)}
 /* shelf */
-.shelf{border-top:1px solid var(--line);padding:12px 0 14px}
+.shelf{border-top:1px solid var(--line);padding:10px 0 12px}
 .shelf h2{font-size:10.5px;letter-spacing:.17em;text-transform:uppercase;color:var(--ink3);
 font-weight:700;margin-bottom:9px}
 .grid{display:grid;grid-template-columns:repeat(6,1fr);gap:8px}
@@ -49,7 +48,7 @@ text-overflow:ellipsis}
 a.tile:hover{border-color:var(--gold);background:var(--goldbg)}
 a.tile b{font-size:14.5px;font-weight:600}
 a.tile span{font-size:12px;color:var(--ink3);margin-left:6px}
-.hint{font-size:12.5px;color:var(--ink3);margin-top:9px}
+.hint{font-size:12.5px;color:var(--ink3);margin-top:8px}
 kbd{font-family:inherit;font-size:12px;font-weight:600;background:var(--line2);
 border:1px solid var(--line);border-radius:4px;padding:1px 6px;color:var(--ink2)}
 @media (max-width:1180px){
